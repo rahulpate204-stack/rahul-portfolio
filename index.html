@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Rahul patel - Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Rahul patel</div>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showPage(event, 'home')">Home</a></li>
+    <li><a href="#" onclick="showPage(event, 'skills')">Skills</a></li>
+    <li><a href="#" onclick="showPage(event, 'education')">Education</a></li>
+    <li><a href="#" onclick="showPage(event, 'projects')">Projects</a></li>
+  </ul>
+</nav>
+
+<!-- ===================== HOME ===================== -->
+<section id="home" class="page active">
+  <div class="home-container">
+    <div class="home-left">
+      <div class="home-eyebrow">Bachelorof computer apllication</div>
+      <h1 class="home-name">Rahul<br><span> Patel</span></h1>
+      <p class="home-title">Web Developer &middot; Problem Solver</p>
+      <p class="home-summary">
+        A passionate BCA student at Oriental University, indore, with hands-on experience building intelligent systems, chatbots, and full-stack web applications. Eager to contribute analytical thinking and innovative solutions to the software industry.
+      </p>
+      <div class="home-actions">
+        <a href="./rahul.resume.pdf" download="rahul_/Downloads/rahul.resume.pdf" class="btn-primary" target="_blank">
+          &#8595; Download Resume
+        </a>
+        <a href="#" onclick="showPage(event,'projects')" class="btn-outline">View Projects &rarr;</a>
+      </div>
+      <div class="home-social">
+        <a href="https://www.linkedin.com/in/rahul-patel-5a18163a7/" target="_blank" class="social-link" title="LinkedIn">in</a>
+        <!-- <a href="" target="_blank" class="social-link" title="GitHub">GH</a> -->
+        <a href="mailto:rahulpate204@gmail.com" class="social-link" title="Email">@</a>
+      </div>
+    </div>
+    <div class="home-right">
+      <div class="photo-frame">
+        <img src="./rahul_photo.png" alt="">
+       <!--  <div class="photo-badge">&#128205; Bengaluru, India</div>-->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section id="skills" class="page">
+  <div class="section-wrapper">
+    <div class="section-header">
+      <div class="section-label">What I Know</div>
+      <h2 class="section-title">S<span>kills  </span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-card-icon">&#128187;</div>
+        <div class="skill-card-title">Programming Languages</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-icon">&#127760;</div>
+        <div class="skill-card-title">Web Development</div>
+        <div class="skill-tags">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-icon">&#128452;</div>
+        <div class="skill-card-title">Backend &amp; Database</div>
+        <div class="skill-tags">
+          <span class="skill-tag">MySQL</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-icon">&#129302;</div>
+        <div class="skill-card-title">AI / ML Tools</div>
+        <div class="skill-tags">
+          <span class="skill-tag">TensorFlow</span>
+          <span class="skill-tag">Keras</span>
+          <span class="skill-tag">OpenCV</span>
+          <span class="skill-tag">Power BI</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-icon">&#128421;</div>
+        <div class="skill-card-title">Computer Skills</div>
+        <div class="skill-tags">
+          <span class="skill-tag">MS Excel</span>
+          <span class="skill-tag">MS Outlook</span>
+          <span class="skill-tag">Network Troubleshooting</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-icon">&#129309;</div>
+        <div class="skill-card-title">Soft Skills</div>
+        <ul class="soft-skill-list">
+          <li>Teamwork &amp; Collaboration</li>
+          <li>Problem Solving</li>
+          <li>Communication</li>
+          <li>Time Management</li>
+          <li>Positive Attitude</li>
+          <li>Adaptability</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EDUCATION ===================== -->
+<section id="education" class="page">
+  <div class="section-wrapper">
+    <div class="section-header">
+      <div class="section-label">Academic Journey</div>
+      <h2 class="section-title">My <span>Education</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="education-timeline">
+      <div class="edu-item">
+        <div class="edu-institution">Oriental University, Indore(m,p)</div>
+        <div class="edu-degree">Bachelor of  Computer Application (Pursuing)</div>
+        <div class="edu-meta">
+          <div class="edu-meta-item">&#128197; Dec 2023 &ndash; Jul 2026</div>
+          <div class="edu-meta-item">&#128205; Indore, India</div>
+        </div>
+        <div class="edu-cgpa">CGPA%:71%</div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-institution">Narmda valley international school Narmdapuram (m,p)</div>
+        <div class="edu-degree"> 12  (Science)</div>
+        <div class="edu-meta">
+          <div class="edu-meta-item">&#128197; 2022 &ndash; 2023</div>
+          <div class="edu-meta-item">&#128205; Narmdapuram,MadhyaPradesh</div>
+        </div>
+        <div class="edu-cgpa">Percentage: 64%</div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-institution"> Narmda valley international School Narmdapuram</div>
+        <div class="edu-degree">Class 10 &mdash;</div>
+        <div class="edu-meta">
+          <div class="edu-meta-item">&#128197; 2020 &ndash; 2021</div>
+          <div class="edu-meta-item">&#128205; Narmdapuram, MadhyaPradesh</div>
+        </div>
+        <div class="edu-cgpa">Percentage: 69%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section id="projects" class="page">
+  <div class="section-wrapper">
+    <div class="section-header">
+      <div class="section-label">What I've Built</div>
+      <h2 class="section-title">Projects &amp; <span>Work</span></h2>
+      <div class="divider"></div>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-number">01</div>
+        <div class="project-icon">&#129517;</div>
+        <h3 class="project-title">Lung Disease Detection System</h3>
+        <ul class="project-points">
+          <li>Achieved 92% accuracy detecting lung diseases using Convolutional Neural Networks</li>
+          <li>Built an interface for healthcare professionals to upload X-rays and get instant predictions</li>
+          <li>Optimized preprocessing pipeline, reducing analysis time by 30%</li>
+          <li>Trained on 10,000+ X-ray images for cross-dataset robustness</li>
+        </ul>
+        <div class="project-tech">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">TensorFlow</span>
+          <span class="tech-tag">Keras</span>
+          <span class="tech-tag">OpenCV</span>
+          <span class="tech-tag">CNN</span>
+        </div>
+      <a href="" target="_blank" class="project-link">&rarr;</a>
+      </div>
+
+      <!--<div class="project-card">
+        <div class="project-number">02</div>
+        <div class="project-icon">&#127970;</div>
+        <h3 class="project-title">Hotel Management System</h3>
+        <ul class="project-points">
+          <li>Designed and implemented a hotel management system to automate bookings</li>
+          <li>Covers guest check-ins/check-outs, room allocation, billing, and reporting</li>
+          <li>Reduces manual overhead and streamlines hotel operations end-to-end</li>
+        </ul>
+        <div class="project-tech">
+          <span class="tech-tag">Java</span>
+          <span class="tech-tag">MySQL</span>
+          <span class="tech-tag">JDBC</span>
+        </div>
+      </div> -->
+
+      <div class="project-card">
+        <div class="project-number">03</div>
+        <div class="project-icon">&#128272;</div>
+        <h3 class="project-title">SecureOTP Generator</h3>
+        <ul class="project-points">
+          <li>Built a professional OTP generator using pure front-end technologies with no external dependencies</li>
+          <li>Leverages the Web Crypto API for cryptographically secure OTP generation</li>
+          <li>Demonstrates efficient state management and secure coding practices</li>
+          <li>Suitable for real-world authentication scenarios</li>
+        </ul>
+        <div class="project-tech">
+          <span class="tech-tag">HTML5</span>
+          <span class="tech-tag">CSS3</span>
+          <span class="tech-tag">Vanilla JS</span>
+          <span class="tech-tag">Web Crypto API</span>
+        </div>
+        
+
+  
+
+      
+    </div>
+
+
+  </div>
+</div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Rahulpatel  &middot; <a href="mailto:siddharthallagi22@gmail.com">rahulpate204@gmail.com</a> &middot; <a href="https://www.linkedin.com/in/rahul-patel-5a18163a7/" target="_blank">LinkedIn</a> &middot; <a href="" target="_blank">GitHub</a></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
